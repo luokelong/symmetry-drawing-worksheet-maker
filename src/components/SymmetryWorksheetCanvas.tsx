@@ -1041,12 +1041,12 @@ export function SymmetryWorksheetCanvas({
                 y={innerY + 24}
                 fill={palette.headingFill}
                 fontFamily={palette.titleFont}
-                fontSize={17}
+                fontSize={17.5}
                 fontWeight={700}
                 textAnchor="middle"
                 dominantBaseline="alphabetic"
               >
-                {`Answer Key · ${clampText(displayTitle, 34)}`}
+                Answer Key
               </text>
               <text
                 x={centerX}
@@ -1058,7 +1058,11 @@ export function SymmetryWorksheetCanvas({
                 textAnchor="middle"
                 dominantBaseline="alphabetic"
               >
-                {`Completed symmetry & coloring solutions (${firstNum}–${lastNum} of ${designs.length})`}
+                {`${clampText(title || 'Complete the Symmetry Drawing & Color', 64)} · ${
+                  firstNum === lastNum
+                    ? `Solution ${firstNum} of ${designs.length}`
+                    : `Solutions ${firstNum}–${lastNum} of ${designs.length}`
+                }`}
               </text>
 
               {/* 2×2 Solution Grid Cards */}
