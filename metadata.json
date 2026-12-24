@@ -1,0 +1,8 @@
+{
+  "name": "Symmetry Drawing Worksheet Maker",
+  "description": "Customize designs, mirror side, tracing guides & themes to create 100% vector printable symmetry drawing and coloring worksheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
